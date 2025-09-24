@@ -1,0 +1,145 @@
+{
+  "id": "default",
+  "platformName": "منصة تعليمية",
+  "logo": {
+    "url": "https://via.placeholder.com/150",
+    "position": "center"
+  },
+  "colors": {
+    "primary": "#3B82F6",
+    "text": "#1F2937",
+    "background": "#F9FAFB",
+    "accent": "#10B981"
+  },
+  "contactInfo": {
+    "phone": "123-456-7890",
+    "email": "info@example.com",
+    "address": "123 شارع المعرفة، مدينة العلوم",
+    "socialLinks": {
+      "facebook": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  "content": {
+    "description": "مدرس متخصص في تقديم تجربة تعليمية فريدة.",
+    "welcomeMessage": "أهلاً بكم في منصتي التعليمية",
+    "footerText": "© 2024 جميع الحقوق محفوظة"
+  },
+  "theme": "modern",
+  "typography": {
+    "fontFamily": "Tajawal, sans-serif",
+    "headingSize": "large",
+    "bodySize": "medium",
+    "lineHeight": "normal",
+    "fontWeight": "normal"
+  },
+  "pageContent": {
+    "header": {
+      "teacherImage": "https://via.placeholder.com/150",
+      "showTeacherImage": true,
+      "teacherImageSize": "medium",
+      "teacherImageShape": "circle",
+      "academicAchievementTitle": "الإنجازات الأكاديمية",
+      "academicAchievements": [
+        "بكالوريوس في الهندسة",
+        "ماجستير في علوم الحاسب"
+      ],
+      "workExperienceTitle": "الخبرة العملية",
+      "workExperiences": [
+        "5 سنوات في التدريس",
+        "3 سنوات في تطوير المناهج"
+      ]
+    },
+    "services": {
+      "title": "خدماتنا",
+      "items": [
+        {
+          "icon": "Users",
+          "title": "دروس خصوصية",
+          "description": "جلسات فردية لتركيز أفضل."
+        },
+        {
+          "icon": "Trophy",
+          "title": "مجموعات تقوية",
+          "description": "لتحفيز الطلاب على التعلم."
+        },
+        {
+          "icon": "Clock",
+          "title": "متابعة مستمرة",
+          "description": "تقارير دورية عن مستوى الطالب."
+        }
+      ]
+    },
+    "achievements": {
+      "title": "إنجازاتنا بالأرقام",
+      "stats": [
+        {
+          "value": "100+",
+          "label": "طالب متفوق"
+        },
+        {
+          "value": "500+",
+          "label": "ساعة تدريس"
+        },
+        {
+          "value": "95%",
+          "label": "نسبة النجاح"
+        },
+        {
+          "value": "10+",
+          "label": "سنوات خبرة"
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "آراء أولياء الأمور",
+      "items": [
+        {
+          "author": "أبو أحمد",
+          "text": "شرح ممتاز ومتابعة رائعة."
+        },
+        {
+          "author": "أم سارة",
+          "text": "ابنتي تحسنت كثيراً بفضل جهودكم."
+        }
+      ]
+    },
+    "footer": {
+      "linksColumnTitle": "روابط سريعة",
+      "links": [
+        {
+          "text": "الرئيسية",
+          "url": "#"
+        },
+        {
+          "text": "عن المدرس",
+          "url": "#"
+        }
+      ],
+      "materialsColumnTitle": "مواد تعليمية",
+      "materials": [
+        {
+          "text": "ملخصات",
+          "url": "#"
+        },
+        {
+          "text": "واجبات",
+          "url": "#"
+        }
+      ],
+      "legalColumnTitle": "قانوني",
+      "legal": [
+        {
+          "text": "سياسة الخصوصية",
+          "url": "#"
+        },
+        {
+          "text": "شروط الاستخدام",
+          "url": "#"
+        }
+      ],
+      "contactColumnTitle": "تواصل معنا"
+    }
+  }
+}

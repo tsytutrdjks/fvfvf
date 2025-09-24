@@ -1,0 +1,174 @@
+{
+  "id": "1",
+  "platformName": "",
+  "logo": {
+    "url": "data:image/png;base64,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",
+    "position": "right"
+  },
+  "colors": {
+    "primary": "#EC4899",
+    "text": "#1F2937",
+    "background": "#FEF7FF",
+    "accent": "#8B5CF6"
+  },
+  "contactInfo": {
+    "phone": "+1 (555) 123-4567",
+    "email": "info@eduplatform.com",
+    "address": "123 Education Street, Learning City, LC 12345",
+    "socialLinks": {
+      "facebook": "https://facebook.com/eduplatform",
+      "twitter": "https://twitter.com/eduplatform",
+      "instagram": "https://instagram.com/eduplatform"
+    }
+  },
+  "content": {
+    "description": "Empowering education through innovative digital learning solutions",
+    "welcomeMessage": "Welcome to our educational platform where learning meets innovation",
+    "footerText": "Transforming education for the digital age"
+  },
+  "theme": "vibrant",
+  "typography": {
+    "fontFamily": "Inter, system-ui, sans-serif",
+    "headingSize": "medium",
+    "bodySize": "medium",
+    "lineHeight": "normal",
+    "fontWeight": "normal"
+  },
+  "pageContent": {
+    "header": {
+      "teacherImage": "\thttps://khaled-sakr.com/static/media/mr-khaled-features-1.e843318752996d6a3b2f.webp",
+      "showTeacherImage": true,
+      "teacherImageSize": "large",
+      "academicAchievementTitle": "التحصيل الأكاديمي",
+      "academicAchievements": [
+        "بكالوريوس الرياضيات - جامعة القاهرة",
+        "ماجستير التربية - جامعة عين شمس",
+        "دبلوم طرق التدريس الحديثة"
+      ],
+      "workExperienceTitle": "الخبرة العملية",
+      "workExperiences": [
+        "15 سنة في التدريس",
+        "مدرس أول رياضيات",
+        "معتمد من وزارة التربية والتعليم"
+      ],
+      "teacherImageShape": "square",
+      "teacherImageWidth": -28,
+      "teacherImageHeight": -21,
+      "teacherImageBorderRadius": -18
+    },
+    "services": {
+      "title": "خدماتنا التعليمية",
+      "items": [
+        {
+          "icon": "Users",
+          "title": "متابعة مستمرة",
+          "description": "متابعة دورية لمستوى الطلاب مع تقارير شهرية مفصلة عن التقدم الأكاديمي"
+        },
+        {
+          "icon": "Trophy",
+          "title": "درجات الامتحانات",
+          "description": "نظام تقييم شامل مع امتحانات دورية ومراجعات مستمرة لضمان أعلى الدرجات"
+        },
+        {
+          "icon": "Clock",
+          "title": "مرونة في المواعيد",
+          "description": "جدول مرن يناسب جميع الطلاب مع إمكانية الحصص الخاصة والمجموعات الصغيرة"
+        }
+      ]
+    },
+    "achievements": {
+      "title": "إنجازاتنا",
+      "stats": [
+        {
+          "value": "500+",
+          "label": "طالب متفوق"
+        },
+        {
+          "value": "15",
+          "label": "سنة خبرة"
+        },
+        {
+          "value": "95%",
+          "label": "نسبة النجاح"
+        },
+        {
+          "value": "24/7",
+          "label": "دعم مستمر"
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "آراء الطلاب",
+      "items": [
+        {
+          "author": "سارة محمد",
+          "text": "أستاذ محمد مدرس ممتاز، شرحه واضح ومبسط، وساعدني كثيراً في تحسين درجاتي في الرياضيات."
+        },
+        {
+          "author": "أحمد علي",
+          "text": "المتابعة المستمرة والاهتمام بكل طالب على حدة جعلني أتفوق في الفيزياء والرياضيات."
+        }
+      ]
+    },
+    "footer": {
+      "linksColumnTitle": "روابط مهمة",
+      "links": [
+        {
+          "text": "الصفحة الرئيسية",
+          "url": "#"
+        },
+        {
+          "text": "عن المدرس",
+          "url": "#"
+        },
+        {
+          "text": "الخدمات",
+          "url": "#"
+        },
+        {
+          "text": "اتصل بنا",
+          "url": "#"
+        }
+      ],
+      "materialsColumnTitle": "المواد التعليمية",
+      "materials": [
+        {
+          "text": "الرياضيات",
+          "url": "#"
+        },
+        {
+          "text": "الفيزياء",
+          "url": "#"
+        },
+        {
+          "text": "الكيمياء",
+          "url": "#"
+        },
+        {
+          "text": "الأحياء",
+          "url": "#"
+        }
+      ],
+      "legalColumnTitle": "معلومات قانونية",
+      "legal": [
+        {
+          "text": "سياسة الخصوصية",
+          "url": "#"
+        },
+        {
+          "text": "شروط الاستخدام",
+          "url": "#"
+        },
+        {
+          "text": "سياسة الاسترداد",
+          "url": "#"
+        },
+        {
+          "text": "اتفاقية الخدمة",
+          "url": "#"
+        }
+      ],
+      "contactColumnTitle": "تواصل معنا"
+    }
+  }
+}

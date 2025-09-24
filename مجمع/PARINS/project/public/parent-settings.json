@@ -1,0 +1,78 @@
+{
+  "login": {
+    "title": "لوحة متابعة ولي الأمر",
+    "subtitle": "قم بتسجيل الدخول لمتابعة أداء الطالب",
+    "phoneLabel": "رقم الهاتف",
+    "studentCodeLabel": "كود الطالب",
+    "loginButton": "تسجيل الدخول",
+    "quickLogin": "للدخول السريع: استخدم أي رقم هاتف وأي كود طالب",
+    "phonePlaceholder": "01xxxxxxxxx",
+    "studentCodePlaceholder": "أدخل كود الطالب"
+  },
+  "header": {
+    "welcome": "مرحباً بك, {studentName}",
+    "logoutButton": "تسجيل الخروج"
+  },
+  "hero": {
+    "title": "متابعة شاملة،",
+    "subtitle": "أول منصة تعليمية في مصر تقدم متابعة شاملة لأداء الطلاب",
+    "description": "مع تقارير مفصلة وإشعارات فورية لأولياء الأمور لضمان أفضل النتائج الأكاديمية",
+    "features": [
+      "متابعة الحضور والغياب",
+      "تقارير الدرجات الفورية",
+      "إشعارات ذكية ومخصصة"
+    ],
+    "cta": "انزل للأسفل",
+    "regularAttendance": "حضور منتظم",
+    "attendanceRate": "نسبة الحضور: 95%",
+    "excellentGrades": "درجات ممتازة",
+    "averageScore": "المتوسط: 88/100",
+    "updatedBooklets": "ملازم محدثة",
+    "newBookletsCount": "12 ملزمة جديدة",
+    "instantNotifications": "إشعارات فورية",
+    "newNotificationsCount": "5 إشعارات جديدة"
+  },
+  "studentInfo": {
+    "studentCode": "كود الطالب: {studentId}",
+    "studentClass": "الصف الثالث الثانوي - علمي"
+  },
+  "selectors": {
+    "year": "اختر السنة",
+    "month": "اختر الشهر",
+    "months": [
+      "يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
+      "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"
+    ]
+  },
+  "sections": {
+    "exams": {
+      "title": "عرض الامتحانات",
+      "lastResult": "آخر نتيجة: 17/20",
+      "subjects": {
+        "physics": "الفيزياء",
+        "chemistry": "الكيمياء",
+        "biology": "الأحياء",
+        "mathematics": "الرياضيات"
+      }
+    },
+    "absence": {
+      "title": "عرض الغياب",
+      "currentMonthAbsence": "غياب الشهر الحالي: {absenceDays} يوم",
+      "sessionAbsence": "غياب عن الحصة",
+      "noAbsenceRecorded": "لا يوجد غياب مسجل لهذا الشهر."
+    },
+    "payments": {
+      "title": "عرض المصاريف",
+      "monthlyFee": "المصاريف الشهرية: 200 جنيه",
+      "feeForMonth": "مصاريف شهر {month}",
+      "amount": "200 جنيه",
+      "paid": "مدفوع",
+      "unpaid": "غير مدفوع"
+    },
+    "booklets": {
+      "title": "عرض الملازم",
+      "subtitle": "تفاصيل حجز واستلام الملازم"
+    }
+  },
+  "loading": "Loading..."
+}

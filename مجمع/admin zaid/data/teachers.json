@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1758727735147-ok2au1hk4",
+    "name": "لارى",
+    "subject": "لبابل ",
+    "domain": "hjn",
+    "email": "لارى@me407p.edu",
+    "password": "SFM^bOvXp&)N",
+    "websiteUrl": "http://localhost:5173?teacher=%D9%84%D8%A7%D8%B1%D9%89%40me407p.edu",
+    "parentUrl": "https://hjn.edu-platform.com/parent-portal",
+    "registrationDate": "2025-09-24T15:28:55.147Z",
+    "subscriptionExpiry": "2026-09-24T15:28:55.147Z",
+    "status": "active",
+    "useCustomTypography": false,
+    "platformUrl": "http://localhost:5173?teacher=%D9%84%D8%A7%D8%B1%D9%89%40me407p.edu"
+  },
+  {
+    "id": "1758727877771-7bnnr7y2b",
+    "name": "khjkhjk",
+    "subject": "khjkjk",
+    "domain": "hjk",
+    "email": "khjkhjk@3dj6w8.edu",
+    "password": "y%TF8bDM&)AV",
+    "websiteUrl": "http://localhost:5173?teacher=khjkhjk%403dj6w8.edu",
+    "parentUrl": "https://hjk.edu-platform.com/parent-portal",
+    "registrationDate": "2025-09-24T15:31:17.771Z",
+    "subscriptionExpiry": "2026-09-24T15:31:17.771Z",
+    "status": "active",
+    "useCustomTypography": false,
+    "platformUrl": "http://localhost:5173?teacher=khjkhjk%403dj6w8.edu"
+  }
+]
